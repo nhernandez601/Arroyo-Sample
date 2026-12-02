@@ -1,4 +1,171 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Arroyo Vista Family Health Center</title><meta name="description" content="Arroyo Vista Family Health Center: medical, dental, vision, and behavioral health care for the whole family at four clinics and a mobile clinic in Northeast Los Angeles."><link rel="alternate" hreflang="en" href="https://nhernandez601.github.io/Arroyo-Sample/"><link rel="alternate" hreflang="es" href="https://nhernandez601.github.io/Arroyo-Sample/es/"><link rel="alternate" hreflang="x-default" href="https://nhernandez601.github.io/Arroyo-Sample/"><link rel="icon" type="image/png" href="/Arroyo-Sample/favicon.png"><link rel="apple-touch-icon" href="/Arroyo-Sample/apple-touch-icon.png"><link rel="preload" href="/Arroyo-Sample/assets/inter.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:Inter;src:url(/Arroyo-Sample/assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}</style><link rel="stylesheet" href="/Arroyo-Sample/_astro/index.BEB5BDOb.css"></head> <body> <a class="skip" href="#main">Skip to main content</a> <aside class="sample" aria-label="Sample site notice">Sample site for review · This is not the live Arroyo Vista website</aside> <header class="site-header"> <!-- Main bar: logo + cascade menus --> <div class="mainbar"><div class="wrap"> <a class="logo" href="/Arroyo-Sample/"><img src="/Arroyo-Sample/assets/logo.png" alt="Arroyo Vista Family Health Center" width="674" height="175"></a> <nav class="primary" aria-label="Main"> <ul> <li> <button class="navbtn" aria-expanded="false" aria-controls="mega-services" data-mega="services"> Services<svg class="i" aria-hidden="true" focusable="false" style="width:16px;height:16px"
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Arroyo Vista Family Health Center</title><meta name="description" content="Arroyo Vista Family Health Center: medical, dental, vision, and behavioral health care for the whole family at four clinics and a mobile clinic in Northeast Los Angeles."><link rel="alternate" hreflang="en" href="https://nhernandez601.github.io/Arroyo-Sample/"><link rel="alternate" hreflang="es" href="https://nhernandez601.github.io/Arroyo-Sample/es/"><link rel="alternate" hreflang="x-default" href="https://nhernandez601.github.io/Arroyo-Sample/"><link rel="icon" type="image/png" href="/Arroyo-Sample/favicon.png"><link rel="apple-touch-icon" href="/Arroyo-Sample/apple-touch-icon.png"><link rel="preload" href="/Arroyo-Sample/assets/inter.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:Inter;src:url(/Arroyo-Sample/assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}</style><link rel="stylesheet" href="/Arroyo-Sample/_astro/index.BEB5BDOb.css">
+<style id="polish">
+/* ===== 1. UNIFORM SECTION SPACING ===== */
+.section{padding:72px 0}
+.hero{padding:80px 0 72px}
+.trust{padding:48px 0}
+.site-footer{padding:64px 0 32px;margin-top:0}
+.donate{margin:0}
+section:has(.donate){padding:0 0 72px}
+
+/* ===== 2. PHOTO COLOR GRADING ===== */
+/* Slight warmth + contrast boost for visual consistency across clinic photos */
+.loc img,
+.involve img,
+.hero-img img,
+.post-media img,
+.video-btn img{
+  filter:brightness(1.03) contrast(1.04) saturate(1.08);
+  transition:filter .3s ease,transform .4s ease;
+}
+.loc:hover img{filter:brightness(1.06) contrast(1.06) saturate(1.12)}
+.post:hover .post-media img{filter:brightness(1.06) contrast(1.06) saturate(1.12)}
+
+/* ===== 3. TYPOGRAPHY UNIFORMITY ===== */
+/* Consistent heading sizes */
+.sec-head h2,
+.section h2:not(.involve h2){font-size:clamp(26px,3vw,36px);line-height:1.2;letter-spacing:-.02em;font-weight:700}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+/* Card body text consistency */
+.svc .body p,
+.loc .body p,
+.post-body .cap,
+.involve .body ul,
+.section p{font-size:16px;line-height:1.6;color:var(--muted)}
+/* Footer text */
+.site-footer,.site-footer p,.site-footer li,.site-footer a{font-size:15px;line-height:1.65}
+.site-footer h2{font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+/* Blockquote in mission */
+blockquote{font-size:clamp(18px,2.2vw,22px);line-height:1.55;font-style:italic;color:var(--ink);border-left:3px solid var(--blue);padding-left:20px;margin:16px 0}
+
+/* ===== 4. HOVER & INTERACTION EFFECTS ===== */
+/* Location cards — add lift + shadow on hover */
+.loc{transition:box-shadow .25s ease,transform .25s ease}
+.loc:hover{box-shadow:0 4px 16px rgba(16,40,64,.1),0 1px 3px rgba(16,40,64,.06);transform:translateY(-3px)}
+/* Event/post cards */
+.post{transition:box-shadow .25s ease,transform .25s ease}
+.post:hover{box-shadow:0 4px 16px rgba(16,40,64,.1);transform:translateY(-2px)}
+/* Nav buttons — subtle underline effect */
+.navbtn{position:relative;transition:color .2s ease}
+.navbtn::after{content:'';position:absolute;bottom:-2px;left:50%;width:0;height:2px;background:var(--blue);transition:width .25s ease,left .25s ease;border-radius:1px}
+.navbtn:hover::after,.navbtn[aria-expanded="true"]::after{width:100%;left:0}
+/* Links with arrow — smooth arrow slide */
+.link{transition:color .2s ease}
+.link:hover{text-decoration:none;color:var(--blue-dark)}
+.link:hover .i{transform:translateX(3px);transition:transform .2s ease}
+.link .i{transition:transform .2s ease}
+/* Buttons — refined hover */
+.btn-primary{transition:background .2s ease,box-shadow .2s ease,transform .15s ease}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,104,181,.25)}
+.btn-dark{transition:background .2s ease,box-shadow .2s ease,transform .15s ease}
+.btn-dark:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(11,46,79,.3)}
+.btn-white{transition:background .2s ease,box-shadow .2s ease,transform .15s ease}
+.btn-white:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,.12)}
+/* Donate CTA hover */
+.donate{transition:box-shadow .3s ease}
+.donate:hover{box-shadow:0 8px 28px rgba(0,104,181,.18)}
+/* Service cards — enhance existing hover */
+.svc{transition:box-shadow .25s ease,transform .25s ease}
+.svc:hover{box-shadow:0 6px 20px rgba(16,40,64,.1);transform:translateY(-3px)}
+/* Video play button pulse */
+.video-btn .play{transition:transform .25s ease,box-shadow .25s ease}
+.video-btn:hover .play{transform:scale(1.08);box-shadow:0 4px 20px rgba(0,104,181,.35)}
+/* Social icons in footer */
+.social a{transition:background .2s ease,transform .2s ease}
+.social a:hover{background:rgba(255,255,255,.25);transform:translateY(-2px)}
+/* Footer links */
+.site-footer ul a{transition:color .2s ease,padding-left .2s ease}
+.site-footer ul a:hover{color:#fff;padding-left:3px}
+/* Quick-action chips in mega menu */
+.qa{transition:background .2s ease,box-shadow .2s ease,transform .15s ease}
+.qa:hover{transform:translateY(-1px);box-shadow:0 2px 8px rgba(0,104,181,.12)}
+/* Address details toggle */
+details.addr summary{transition:color .2s ease}
+details.addr summary:hover{color:var(--blue)}
+/* Phone number links */
+.tel{transition:color .2s ease}
+.tel:hover{color:var(--blue)}
+/* Post meta links */
+.plinks a{transition:color .2s ease,background .2s ease}
+.plinks a:hover{color:var(--blue-dark)}
+
+/* ===== 5. FOOTER POLISH ===== */
+/* Better column layout and spacing */
+.site-footer .cols{gap:40px}
+.fcol-brand{padding-right:16px}
+.fcol-brand p{color:#a8bdd0;margin-top:12px;font-size:14.5px;line-height:1.6}
+/* Emergency line in footer — more visible */
+.emerg-f{margin-top:16px;padding:10px 14px;background:rgba(255,255,255,.07);border-radius:10px;font-size:14px;font-weight:500;color:#e0e8ef;display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.08)}
+/* Larger social icons */
+.social a{width:44px;height:44px}
+.social a .i{width:22px!important;height:22px!important}
+.social span{display:none}
+/* Better spacing for FTCA disclaimer */
+.ftca{margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:13px;line-height:1.6;color:#7a8fa3}
+/* Legal bar */
+.legal{margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);font-size:13px;color:#7a8fa3}
+.legal a{color:#8da0b5;transition:color .2s}
+.legal a:hover{color:#fff}
+
+/* ===== 6. TRUST BAR ADJUSTMENTS ===== */
+/* Soften the navy with a subtle gradient */
+.trust{background:linear-gradient(135deg,var(--navy) 0%,#0d3a60 100%)}
+.trust .grid{gap:32px}
+.trust .item{text-align:center}
+.trust .num{font-size:clamp(28px,3.2vw,38px);font-weight:800}
+.trust .label{font-size:14px;opacity:.85;margin-top:4px}
+
+/* ===== 7. MOBILE IMPROVEMENTS ===== */
+@media(max-width:900px){
+  .section{padding:56px 0}
+  .hero{padding:56px 0 48px}
+  .site-footer .cols{grid-template-columns:1fr 1fr;gap:28px}
+  .fcol-brand{grid-column:1/-1}
+}
+@media(max-width:760px){
+  .section{padding:40px 0}
+  .hero{padding:40px 0 36px}
+  section:has(.donate){padding:0 0 40px}
+  /* Prevent horizontal overflow */
+  .wrap{overflow-x:hidden}
+  body{overflow-x:hidden}
+  /* Better card grids on mobile */
+  .svc-grid.three{grid-template-columns:1fr!important}
+  .svc-grid.three .svc{margin-bottom:12px}
+  /* Location cards stack better */
+  .loc-grid{grid-template-columns:1fr!important;gap:16px}
+  /* Event posts single column */
+  .post-grid{grid-template-columns:1fr!important;gap:20px}
+  /* Footer single column on smallest screens */
+  .site-footer .cols{grid-template-columns:1fr;gap:24px}
+  .fcol-brand{padding-right:0}
+  /* Trust bar mobile polish */
+  .trust{padding:28px 0}
+  .trust .grid{gap:16px;padding:20px 16px}
+  /* Emergency banner */
+  .emerg{font-size:14px;padding:12px 16px}
+  /* Mission/involve split */
+  .split{flex-direction:column;gap:28px}
+  /* Video section responsive */
+  .video-sec .wrap{flex-direction:column;gap:24px}
+  /* Mobile bar spacing from bottom */
+  .mbar{padding-bottom:max(8px,env(safe-area-inset-bottom))}
+  /* Mega menu close button easier to tap */
+  .mega-close{min-width:44px;min-height:44px}
+  /* Donate CTA responsive */
+  .donate{flex-direction:column;text-align:center;gap:16px;padding:28px 20px}
+  /* Section headings tighter on mobile */
+  .sec-head{flex-direction:column;gap:12px;text-align:center}
+  .sec-head .link{align-self:center}
+}
+/* Focus-visible for keyboard nav */
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:4px}
+/* Smooth scrolling */
+html{scroll-behavior:smooth}
+/* Better image rendering */
+img{image-rendering:auto;-webkit-font-smoothing:antialiased}
+</style>
+</head> <body> <a class="skip" href="#main">Skip to main content</a> <aside class="sample" aria-label="Sample site notice">Sample site for review · This is not the live Arroyo Vista website</aside> <header class="site-header"> <!-- Main bar: logo + cascade menus --> <div class="mainbar"><div class="wrap"> <a class="logo" href="/Arroyo-Sample/"><img src="/Arroyo-Sample/assets/logo.png" alt="Arroyo Vista Family Health Center" width="674" height="175"></a> <nav class="primary" aria-label="Main"> <ul> <li> <button class="navbtn" aria-expanded="false" aria-controls="mega-services" data-mega="services"> Services<svg class="i" aria-hidden="true" focusable="false" style="width:16px;height:16px"
   
   xmlns="http://www.w3.org/2000/svg"
   width="24"
