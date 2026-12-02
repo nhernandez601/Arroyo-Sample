@@ -100,10 +100,12 @@ details.addr summary:hover{color:var(--blue)}
 .feature .btn:hover{transform:translateY(-1px)}
 
 /* ===== 5. MEGA MENU & DRAWER FADE ===== */
-.mega{transition:opacity .25s ease,visibility .25s ease;opacity:0;visibility:hidden}
-.mega.is-open{opacity:1;visibility:visible}
-.drawer{transition:opacity .25s ease,visibility .25s ease;opacity:0;visibility:hidden}
-.drawer.is-open{opacity:1;visibility:visible}
+.mega{transition:opacity .4s ease!important;opacity:0!important;pointer-events:none!important}
+.mega[hidden]{display:none!important}
+.mega.is-open{opacity:1!important;pointer-events:auto!important}
+.drawer{transition:opacity .35s ease;pointer-events:none}
+.drawer:not([hidden]){opacity:0}
+.drawer.is-open{opacity:1;pointer-events:auto}
 
 /* ===== 6. FOOTER POLISH ===== */
 .site-footer .cols{gap:24px}
